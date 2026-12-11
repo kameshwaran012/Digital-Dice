@@ -46,7 +46,7 @@ Each LED has a 220 ohm resistor in series and its cathode connected to GND.
 
 **Simulation:** create an Arduino Uno project on [Wokwi](https://wokwi.com), paste `diagram.json` and the sketch code, then press Play.
 
-The projects online demo link i hae done->https://wokwi.com/projects/483122490669063169
+The projects online demo link i have done->https://wokwi.com/projects/483122490669063169
 
 
 ## Repository structure
